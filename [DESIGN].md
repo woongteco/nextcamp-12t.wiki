@@ -20,6 +20,14 @@
 
 ![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/d64c77fb-2dea-4420-b58a-182767732c6d)
 
+## Spacing
+
+<img width="1408" alt="Spacing" src="https://github.com/woongteco/nextcamp-12t/assets/64389223/a7dccfeb-a842-4c89-8f7d-a32195f8d004">
+
+## Shadow (Elevation)
+
+<img width="1536" alt="Elevation" src="https://github.com/woongteco/nextcamp-12t/assets/64389223/76cd980c-e5c5-4eb4-bd62-b4c01c5ef606">
+
 # 공통 컴포넌트
 
 ## GNB
