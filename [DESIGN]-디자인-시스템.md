@@ -1,20 +1,3 @@
-## Font
-
-![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/69b769f7-14d3-4495-9f69-fcde86e7c4d5)
-
-## Layout
-
-![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/301b0431-1845-4781-8ef4-91de022bbb52)
-
-## Color
-
-### Main Color
-
-![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/9b4b7c1a-da77-48da-b05d-59dafe9ed7c8)
-
-### 색 사용
-
-![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/d64c77fb-2dea-4420-b58a-182767732c6d)
 
 ## Common Component 
 
