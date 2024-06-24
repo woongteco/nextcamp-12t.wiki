@@ -1,3 +1,5 @@
+> ✳️ Figma 디자인 파일 [웅테코 기획>디자인 시스템 페이지]의 디자인 시스템을 이미지로 저장했습니다.
+
 # 디자인 시스템
 
 ## Font
@@ -34,3 +36,7 @@
 ![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/7d31c7a1-8eca-4414-9a32-f4d2bb749874)
 
 ## Components
+
+- button
+- input
+- card
