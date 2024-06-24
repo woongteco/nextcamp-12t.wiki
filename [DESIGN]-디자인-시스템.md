@@ -14,7 +14,7 @@
 
 ### 색 사용
 
-![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/a4b7c131-59af-4538-b840-7694e41aa07e)
+![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/d64c77fb-2dea-4420-b58a-182767732c6d)
 
 ## Common Component 
 
