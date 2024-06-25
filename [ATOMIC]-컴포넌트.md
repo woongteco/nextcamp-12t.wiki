@@ -13,7 +13,7 @@
 
 input, button, label과 같이 분해할 수 없는 화면 요소입니다. HTML element 이외에 폰트나 <head> 내부의 메타데이터 태그와 같이 단일 컴포넌트로 사용하기는 힘든 추상적인 요소들도 포함됩니다.
 
-- Link/<a>
+- Link / anchor tag
 - button
 - label
 - input : text, number, date-range, checkbox, radio, image-file, password, email, search
