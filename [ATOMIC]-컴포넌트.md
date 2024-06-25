@@ -19,7 +19,7 @@ input, button, label과 같이 분해할 수 없는 화면 요소입니다. HTML
 - input : text, number, date-range, checkbox, radio, image-file, password, email, search
 - 이미지 : 프로필 이미지, 로고 이미지, 썸네일
 - 페이지 제목
-- 안내 메세지(<p>, <span>)
+- 안내 메세지
 - 아이콘
 
 ## Molecule
