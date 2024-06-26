@@ -21,7 +21,7 @@ ex) feature/dev-*
 - feature/dev-register
 - feature/dev-my
 - feature/dev-hooks ( 커스텀 훅 )
-- feature/dev-Status ( 상태관리 )
+- feature/dev-status ( 상태관리 )
 ```
 
 [Git Workflow](https://www.atlassian.com/ko/git/tutorials/comparing-workflows/gitflow-workflow)
