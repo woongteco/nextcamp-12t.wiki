@@ -1,18 +1,18 @@
-- **메인페이지 [ / ]**
+- ## 메인페이지 [ / ]
     - (rotue)
     - (route)/page.tsx
     - (route)/layout.tsx
 
-- **로그인 & 회원가입**
-    - **회원가입**
+- ## 로그인 & 회원가입
+    - ### 회원가입
         - /register :이메일로 회원가입
         - /register/auth : 회원가입 이메일 인증
         - /register/category : 관심 카테고리 선택 ( 건너뛰기 )
-    - **로그인**
+    - ### 로그인
         - /login : 이메일로 로그인
         - /find : 이메일 찾기
         - /pw-reset : 비밀번호 재설정
-    - **(auth)**
+    - ### (auth)
         - (auth)/layout.tsx
         - (auth)/page.tsx
         - (auth)/register/page.tsx : 이메일로 회원가입
@@ -22,23 +22,23 @@
         - (auth)/find/page.tsx : 이메일 찾기
         - (auth)/pw-reset/page.tsx : 비밀번호 재설정
 
-- **스터디룸**
+- ## 스터디룸
     - /studyroom/create : 스터디룸 개설
     - /studyroom/[studyroomId] : 스터디 참여자 입장 스터디룸
     - /studyroom/[studyroomId] : 스터디 개설자 입장 스터디룸
     - /studyroom/[studyroomId]/setting : 스터디 개설자 스터디룸 설정
-    - **(studyroom)**
+    - ### (studyroom)
         - (studyroom)/studyroom/create/page.tsx : 스터디룸 개설
         - (studyroom)/studyroom/[studyroomId]/page.tsx : 스터디룸 입장
         - (studyroom)/studyroom/[studyroomId]/setting/page.tsx : 스터디개설자 스터디룸 설정
 
-- **마이페이지**
+- ## 마이페이지
     - /my/profile : 내 프로필
     - /my/study : 내 스터디 활동
     - /my/like-study : 찜한 스터디
     - /my/post : 내가 작성한 글
     - /logout : 로그아웃 ( 버튼 )
-    - **(route)**
+    - ### (route)
         - (route)/my/layout.tsx
         - (route)/my/page.tsx
         - (route)/my/profile/page.tsx : 내 프로필
@@ -46,20 +46,20 @@
         - (route)/my/like-study/page.tsx : 찜한 스터디
         - (route)/my/post/page.tsx : 내가 작성한 글
 
-- **커뮤니티**
+- ## 커뮤니티
     - /post : 커뮤니티 홈
     - /post/[postId] : 커뮤니티 상세게시글
     - /post/write : 커뮤니티 글쓰기 페이지
-    - **(route)**
+    - ### (route)
         - (route)/post/page.tsx
         - (route)/post/[postId]/page.tsx
         - (route)/post/write/page.tsx
 
-- **스터디**
+- ## 스터디
     - /study : 스터디 페이지
     - /study/search?s=검색결과( 조건에 따른 key값 ) : 스터디 검색 결과
     - /study/[studyId] : 스터디 상세페이지
-    - **(route)**
+    - ### (route)
         - (route)/study/page.tsx : 스터디 페이지
         - (route)/study/search/page.tsx : 스터디 검색결과 페이지
         - (route)/study/[studyId]/page.tsx : 스터디 상세페이지
