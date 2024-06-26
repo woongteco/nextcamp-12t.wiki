@@ -45,6 +45,11 @@
 
 ## Components
 
-- button
-- input
-- card
+### button
+![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/01d78e68-3342-4f76-8ce7-7d9c21f08f72)
+
+### input
+![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/c2891707-4516-4c16-9bc8-c60e75a79dac)
+
+### card
+![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/60b67f7d-7b19-4352-b2e6-ddeb292120c0)
