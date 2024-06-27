@@ -7,8 +7,9 @@
 ![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/69b769f7-14d3-4495-9f69-fcde86e7c4d5)
 
 ## Layout
+![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/79adbb93-127f-475c-8824-be10175c221c)
 
-![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/301b0431-1845-4781-8ef4-91de022bbb52)
+![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/268a4819-7da1-417c-af16-b6c2698086d8)
 
 ## Color
 
@@ -49,7 +50,7 @@
 ![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/01d78e68-3342-4f76-8ce7-7d9c21f08f72)
 
 ### input
-![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/c2891707-4516-4c16-9bc8-c60e75a79dac)
+![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/0be32144-cb92-4615-85ae-44fd668b9323)
 
 ### card
 ![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/60b67f7d-7b19-4352-b2e6-ddeb292120c0)
