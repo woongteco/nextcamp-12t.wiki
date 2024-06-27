@@ -53,3 +53,12 @@
 
 ### card
 ![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/60b67f7d-7b19-4352-b2e6-ddeb292120c0)
+
+## Breakpoints
+
+```ts
+// sm: mobile   @media (min-width: 640px)
+// md: tablet   @media (min-width: 768px)
+// lg: desktop  @media (min-width: 1024px)
+// xl: big desktop (main) @media (min-width: 1280px)
+```
