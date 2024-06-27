@@ -4,7 +4,7 @@
 feature/setting : 설정, 셋팅 변경사항
 feature/layout : 해당페이지 layout틀 잡은 경우
 feature/route : 디렉토리구조 추가, 수정, 삭제
-feature/common : common폴더 내 component 추가, 수정, 삭제할 경우
+feature/common-* : common폴더 내 component 추가, 수정, 삭제할 경우
 feature/desgin-* : styling
 feature/dev-* : 기능개발 구현
 ```
