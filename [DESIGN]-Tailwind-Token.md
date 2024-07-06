@@ -32,6 +32,100 @@ CSS 속성 값 키워드 지정
 
 ### font-size
 
+```ts
+// 1rem = 16px 기준으로 계산됨
+H1: [
+  pxToRem(56),
+  {
+    lineHeight: "128.6%",
+    letterSpacing: "-0.0319em",
+    fontWeight: 700, // "bold",
+  },
+],
+H2: [
+  pxToRem(32),
+  {
+    lineHeight: "133.4%",
+    letterSpacing: "-0.027em",
+    fontWeight: 700, // "bold",
+  },
+],
+H3: [
+  pxToRem(22),
+  {
+    lineHeight: "136.4%",
+    letterSpacing: "-0.0194em",
+    fontWeight: 700, // "bold",
+  },
+],
+H4: [
+  pxToRem(18),
+  {
+    lineHeight: "144.5%",
+    letterSpacing: "-0.0002em",
+    fontWeight: 700, // "bold",
+  },
+],
+subtitle: [
+  pxToRem(14),
+  {
+    lineHeight: "136.4%",
+    letterSpacing: "-0.0194em",
+    fontWeight: 400, // "regular",
+  },
+],
+caption: [
+  pxToRem(12),
+  {
+    lineHeight: "133.4%",
+    letterSpacing: "0",
+    fontWeight: 400, //" regular",
+  },
+],
+"body-400": [
+  pxToRem(16),
+  {
+    lineHeight: "150%",
+    letterSpacing: "0",
+    fontWeight: 400, // "regular",
+  },
+],
+"body-600": [
+  pxToRem(16),
+  {
+    lineHeight: "150%",
+    letterSpacing: "0",
+    fontWeight: 600, // "semibold"
+  },
+],
+"label-400": [
+  pxToRem(14),
+  {
+    lineHeight: "142.9%",
+    letterSpacing: "0",
+    fontWeight: 400, // "regular",
+  },
+],
+"label-600": [
+  pxToRem(14),
+  {
+    lineHeight: "142.9%",
+    letterSpacing: "0",
+    fontWeight: 600, // "semibold"
+  },
+],
+"label-form": [
+  pxToRem(18),
+  {
+    lineHeight: "144.5%",
+    letterSpacing: "-0.02%",
+    fontWeight: 600, // "semibold"
+  },
+],
+```
+
+![image](https://github.com/woongteco/nextcamp-12t/assets/64389223/92b4c3f1-43d6-4ef4-9a3e-e5c62d09f538)
+
 ### colors
 
 **Basic Color**
