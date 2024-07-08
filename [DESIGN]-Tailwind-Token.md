@@ -255,8 +255,8 @@ margin: "16px",
 
 ```ts
 // animate-*
+slidein: "slidein 200ms cubic-bezier(.41,.73,.51,1.02)",
 enter: "enter 200ms ease-out",
-"slide-in": "slide-in 200ms cubic-bezier(.41,.73,.51,1.02)",
 leave: "leave 150ms ease-in forwards",
 ```
 
@@ -264,11 +264,15 @@ leave: "leave 150ms ease-in forwards",
 
 animate 속성에서 사용되는 애니메이션 키프레임을 설정합니다.
 
+- slidein (from bottom): 아래(y 100%)에서 현재 위치로 이동하며 화면에 들어오는 애니메이션 (예: toast notification)
 - enter: 작은 크기(90%)에서 커지며(100%) 등장(fade-in)하는 애니메이션
 - leave: 작아지며 fade-out 애니메이션
-- slide-in: 아래(y 100%)에서 현재 위치로 이동하며 화면에 들어오는 애니메이션 (예: toast notification)
 
 ```ts
+slidein: {
+  "0%": { transform: "translateY(100%)" },
+  "100%": { transform: "translateY(0)" },
+},
 enter: {
   "0%": { transform: "scale(0.9)", opacity: "0" },
   "100%": { transform: "scale(1)", opacity: "1" },
@@ -276,9 +280,5 @@ enter: {
 leave: {
   "0%": { transform: "scale(1)", opacity: "1" },
   "100%": { transform: "scale(0.9)", opacity: "0" },
-},
-"slide-in": {
-  "0%": { transform: "translateY(100%)" },
-  "100%": { transform: "translateY(0)" },
 },
 ```
