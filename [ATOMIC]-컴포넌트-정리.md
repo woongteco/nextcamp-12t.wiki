@@ -68,4 +68,4 @@ page를 이루는 구분되는 요소입니다. page에서 구현되는 각 영�
 
 ## page/
 
-Layout과 Tamplate, Organism을 사용하여 실제 데이터를 표현합니다. 다른 곳에서 반복되지 않습니다.
+Layout과 Tamplate, Organism을 사용하여 실제 데이터를 표현합니다. 다른 곳에서 반복되지 않습니다. Next.js의 앱 라우터는 src/app/**/page.tsx 하나하나가 페이지로 라우트되기 때문에 현재 프로젝트에서 따로 common 폴더에서 관리하지 않습니다.
