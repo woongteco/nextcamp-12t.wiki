@@ -263,9 +263,10 @@ leave: "leave 150ms ease-in forwards",
 ### keyframes
 
 animate 속성에서 사용되는 애니메이션 키프레임을 설정합니다.
+
 - enter: 작은 크기(90%)에서 커지며(100%) 등장(fade-in)하는 애니메이션
 - leave: 작아지며 fade-out 애니메이션
-- slide-in: 아래(y 100%)에서 현재 위치로 이동하며 화면에 들어오는 애니메이션
+- slide-in: 아래(y 100%)에서 현재 위치로 이동하며 화면에 들어오는 애니메이션 (예: toast notification)
 
 ```ts
 enter: {
