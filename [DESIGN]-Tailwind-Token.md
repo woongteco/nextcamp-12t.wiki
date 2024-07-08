@@ -247,3 +247,37 @@ twenty: "1.25rem", // *16px(1rem) => 20px
 "margin-lg": "24px",
 margin: "16px",
 ```
+
+### animation
+
+아래 keyframes에서 정의한 애니메이션 키프페임을 실행합니다.   
+[*cubic-bezier 곡선 참고](https://cubic-bezier.com/#.41,.73,.51,1.02)
+
+```ts
+// animate-*
+enter: "enter 200ms ease-out",
+"slide-in": "slide-in 200ms cubic-bezier(.41,.73,.51,1.02)",
+leave: "leave 150ms ease-in forwards",
+```
+
+### keyframes
+
+animate 속성에서 사용되는 애니메이션 키프레임을 설정합니다.
+- enter: 작은 크기(90%)에서 커지며(100%) 등장(fade-in)하는 애니메이션
+- leave: 작아지며 fade-out 애니메이션
+- slide-in: 아래(y 100%)에서 현재 위치로 이동하며 화면에 들어오는 애니메이션
+
+```ts
+enter: {
+  "0%": { transform: "scale(0.9)", opacity: "0" },
+  "100%": { transform: "scale(1)", opacity: "1" },
+},
+leave: {
+  "0%": { transform: "scale(1)", opacity: "1" },
+  "100%": { transform: "scale(0.9)", opacity: "0" },
+},
+"slide-in": {
+  "0%": { transform: "translateY(100%)" },
+  "100%": { transform: "translateY(0)" },
+},
+```
