@@ -2,7 +2,7 @@
 
 ### Table of Contents
 
-- **Home**
+- **Cover**
 - **[ATOMIC] 컴포넌트 정리**
   - 아토믹 디자인 시스템을 기반으로 공통 컴포넌트를 분류하고 정리합니다. 
 - **[DESIGN] Tailwind Token**
