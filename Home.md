@@ -1,5 +1,3 @@
-![image](https://github.com/user-attachments/assets/31cc3274-77ab-4885-a15c-0006cf73d129)
-
 ### Table of Contents
 
 - **Home**
@@ -13,3 +11,5 @@
   - 사이트맵에 따른 Next.js 앱 라우트를 구현하고 있는 페이지 URL과 각 라우트 디렉토리를 정리합니다.
 - **Git commit & banch 전략**
   - 깃 커밋 시 사용되는 태그와 브랜치 네이밍 및 전략에 대해 정리합니다.
+
+<img alt="CHEMEET Logo" src="https://github.com/woongteco/nextcamp-12t/blob/main/public/icons/logo/logo.svg" align="right" />
