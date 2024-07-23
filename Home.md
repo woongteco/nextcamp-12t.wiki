@@ -11,7 +11,9 @@
   - 피그마 디자인 시스템을 정리합니다.
 - **[ROUTE] 페이지 URL & Directory**
   - 사이트맵에 따른 Next.js 앱 라우트를 구현하고 있는 페이지 URL과 각 라우트 디렉토리를 정리합니다.
-- **Git commit & banch 전략**
-  - 깃 커밋 시 사용되는 태그와 브랜치 네이밍 및 전략에 대해 정리합니다.
+- **Git Convention & Deploy**
+  - 깃 커밋 시 사용되는 태그와 브랜치 네이밍 및 전략과 배포 전 기본적으로 확인해야할 사항, 배포 버전 작성에 대해 정리합니다.
+- **트러블 슈팅**
+  - 프로젝트의 주요 트러블 슈팅 기록을 정리합니다.
 
 <img alt="CHEMEET Logo" src="https://github.com/woongteco/nextcamp-12t/blob/main/public/icons/logo/logo.svg" align="right" />
